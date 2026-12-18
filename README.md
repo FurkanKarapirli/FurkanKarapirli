@@ -6,27 +6,15 @@
 
 **Languages & Core**
 
-![C#](https://img.shields.io/badge/C%23-24292F?style=flat-square)
-![Kotlin](https://img.shields.io/badge/Kotlin-24292F?style=flat-square)
-![Python](https://img.shields.io/badge/Python-24292F?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-24292F?style=flat-square)
+`C#` `Kotlin` `Python` `SQL`
 
 **Mobile, Web & Cloud**
 
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-24292F?style=flat-square)
-![Firebase](https://img.shields.io/badge/Firebase-24292F?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-24292F?style=flat-square)
-![CSS3](https://img.shields.io/badge/CSS3-24292F?style=flat-square)
+`Jetpack Compose` `Firebase` `JavaScript` `HTML5` `CSS3`
 
 **Tools & Modeling**
 
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-24292F?style=flat-square)
-![Android Studio](https://img.shields.io/badge/Android_Studio-24292F?style=flat-square)
-![MATLAB](https://img.shields.io/badge/MATLAB-24292F?style=flat-square)
-![Camunda Modeler](https://img.shields.io/badge/Camunda_Modeler-24292F?style=flat-square)
+`Git` `GitHub` `Visual Studio` `Android Studio` `MATLAB` `Camunda Modeler`
 
 ## Current Focus
 
