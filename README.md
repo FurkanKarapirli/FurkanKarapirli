@@ -24,8 +24,9 @@
 
 ## Featured Projects
 
-- **CitWeety** *(Kotlin, Jetpack Compose, Firebase)* — Android travel and audio-guide application co-developed with a six-student international team at the University of Zielona Góra (Spring 2026).
+- **[CitWeety](https://github.com/ozgeucr/CitWeety)** *(Kotlin, Jetpack Compose, Room, Firebase)* — Android travel and audio-guide application co-developed with a six-student international team at the University of Zielona Góra (Spring 2026). My contributions included UI components, navigation, the voice assistant feature (`VoiceAssistantActivity.kt` and tourist travel phrases), Firebase data integration verification, and debugging.
 - **TCP Multiplayer Trivia Game** *(C#, TCP Sockets)* — Client-server console trivia application (`BilgiYarismasi.Sunucu` / `BilgiYarismasi.Istemci`) running over TCP port 5000 with multi-player sessions, 20-second timed rounds, scoring, tie handling, and disconnect recovery.
+- **[Image Editing Application](https://github.com/FurkanKarapirli/Image-Editing-Application-Using-Python)** *(Python, Tkinter, Pillow)* — Desktop image editor supporting brightness, contrast, and sharpness adjustments, grayscale/sepia effects, filters, resizing, and text overlays.
 
 ## Leadership & Activities
 
